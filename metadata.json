@@ -1,0 +1,5 @@
+{
+  "name": "(مولد الجداول المدرسية)",
+  "description": "An application to generate school schedules by inputting teachers, classes, subjects, and assignments. It uses AI to create an optimized timetable.",
+  "requestFramePermissions": []
+}
